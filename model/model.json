@@ -1,0 +1,24 @@
+{
+ "model": "multilingual-e5-small-int8",
+ "file": "model_quantized.onnx",
+ "size": 118308185,
+ "sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+ "part_size": 8388608,
+ "parts": [
+  "part-00",
+  "part-01",
+  "part-02",
+  "part-03",
+  "part-04",
+  "part-05",
+  "part-06",
+  "part-07",
+  "part-08",
+  "part-09",
+  "part-10",
+  "part-11",
+  "part-12",
+  "part-13",
+  "part-14"
+ ]
+}
